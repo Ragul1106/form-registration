@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+}
+
+.navbar {
+    background: #333;
+    padding: 10px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.flash.success {
+    background-color: #4CAF50;
+    padding: 10px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.has-error input {
+    border: 2px solid red;
+}
+
+.error {
+    color: red;
+    font-size: 0.9em;
+}
